@@ -1,0 +1,42 @@
+{
+  "name": "Redbutton Design System",
+  "id": "redbutton-design-system",
+  "version": "1.0.0",
+  "description": "Red button component design system for Figma Make",
+  "author": "Your Name",
+  "components": [
+    {
+      "name": "Redbutton",
+      "id": "redbutton",
+      "description": "Red button component with multiple variants and sizes",
+      "renderer": "https://yourusername.github.io/redbutton-design-system/redbutton-renderer.js",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "variant": {
+            "type": "string",
+            "enum": ["primary", "secondary", "ghost"],
+            "default": "primary",
+            "description": "Button variant style"
+          },
+          "size": {
+            "type": "string", 
+            "enum": ["small", "medium", "large"],
+            "default": "medium",
+            "description": "Button size"
+          },
+          "text": {
+            "type": "string",
+            "default": "Button",
+            "description": "Button text content"
+          },
+          "disabled": {
+            "type": "boolean",
+            "default": false,
+            "description": "Whether button is disabled"
+          }
+        }
+      }
+    }
+  ]
+}

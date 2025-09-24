@@ -1,0 +1,29 @@
+{
+  "name": "redbutton-design-system",
+  "version": "1.0.0",
+  "description": "Redbutton JSON-based design system component for Figma integration",
+  "main": "design-system.json",
+  "files": [
+    "design-system.json",
+    "registry.json", 
+    "redbutton-renderer.js",
+    "preview.html"
+  ],
+  "scripts": {
+    "serve": "python3 -m http.server 8080",
+    "build": "node build.js"
+  },
+  "keywords": [
+    "redbutton",
+    "design-system",
+    "figma",
+    "components",
+    "json",
+    "ui"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

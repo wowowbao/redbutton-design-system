@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redbutton Component Preview</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f8fafc;
+            padding: 40px;
+            margin: 0;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            color: #1f2937;
+            margin-bottom: 8px;
+        }
+        
+        .subtitle {
+            color: #6b7280;
+            margin-bottom: 40px;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+        }
+        
+        .section h2 {
+            color: #374151;
+            margin-bottom: 16px;
+            font-size: 18px;
+        }
+        
+        .button-group {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        
+        /* Primary Redbutton */
+        .redbutton-primary {
+            background-color: #DC2626;
+            color: #FFFFFF;
+            border: none;
+            border-radius: 8px;
+            padding: 12px 24px;
+            font-family: 'Inter', sans-serif;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 24px;
+            min-width: 120px;
+            height: 48px;
+            cursor: pointer;
+            transition: all 0.2s ease-in-out;
+            box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+        }
+        
+        .redbutton-primary:hover {
+            background-color: #B91C1C;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        
+        .redbutton-primary:active {
+            background-color: #991B1B;
+            transform: translateY(1px);
+        }
+        
+        .redbutton-primary:disabled {
+            background-color: #FCA5A5;
+            color: #FEF2F2;
+            cursor: not-allowed;
+        }
+        
+        /* Secondary Redbutton */
+        .redbutton-secondary {
+            background-color: transparent;
+            color: #DC2626;
+            border: 1px solid #DC2626;
+            border-radius: 8px;
+            padding: 12px 24px;
+            font-family: 'Inter', sans-serif;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 24px;
+            min-width: 120px;
+            height: 48px;
+            cursor: pointer;
+            transition: all 0.2s ease-in-out;
+        }
+        
+        .redbutton-secondary:hover {
+            background-color: #FEF2F2;
+            border-color: #B91C1C;
+            box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+        }
+        
+        .redbutton-secondary:active {
+            background-color: #FEE2E2;
+        }
+        
+        .redbutton-secondary:disabled {
+            background-color: transparent;
+            color: #FCA5A5;
+            border-color: #FCA5A5;
+            cursor: not-allowed;
+        }
+        
+        /* Ghost Redbutton */
+        .redbutton-ghost {
+            background-color: transparent;
+            color: #DC2626;
+            border: none;
+            border-radius: 8px;
+            padding: 12px 24px;
+            font-family: 'Inter', sans-serif;
+            font-size: 16px;
+            font-weight: 600;
+            line-height: 24px;
+            min-width: 120px;
+            height: 48px;
+            cursor: pointer;
+            transition: all 0.2s ease-in-out;
+        }
+        
+        .redbutton-ghost:hover {
+            background-color: #FEF2F2;
+        }
+        
+        .redbutton-ghost:active {
+            background-color: #FEE2E2;
+        }
+        
+        .redbutton-ghost:disabled {
+            background-color: transparent;
+            color: #FCA5A5;
+            cursor: not-allowed;
+        }
+        
+        /* Size variants */
+        .redbutton-small {
+            padding: 8px 16px;
+            font-size: 14px;
+            line-height: 20px;
+            height: 36px;
+            min-width: 100px;
+        }
+        
+        .redbutton-large {
+            padding: 16px 32px;
+            font-size: 18px;
+            line-height: 28px;
+            height: 56px;
+            min-width: 140px;
+        }
+        
+        .code-block {
+            background: #f3f4f6;
+            border-radius: 8px;
+            padding: 16px;
+            font-family: 'Monaco', 'Menlo', monospace;
+            font-size: 14px;
+            color: #374151;
+            overflow-x: auto;
+            margin-top: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Redbutton Component</h1>
+        <p class="subtitle">Design system component for Figma integration</p>
+        
+        <div class="section">
+            <h2>Primary Redbuttons</h2>
+            <div class="button-group">
+                <button class="redbutton-primary redbutton-small">Small</button>
+                <button class="redbutton-primary">Medium</button>
+                <button class="redbutton-primary redbutton-large">Large</button>
+                <button class="redbutton-primary" disabled>Disabled</button>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>Secondary Redbuttons</h2>
+            <div class="button-group">
+                <button class="redbutton-secondary redbutton-small">Small</button>
+                <button class="redbutton-secondary">Medium</button>
+                <button class="redbutton-secondary redbutton-large">Large</button>
+                <button class="redbutton-secondary" disabled>Disabled</button>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>Ghost Redbuttons</h2>
+            <div class="button-group">
+                <button class="redbutton-ghost redbutton-small">Small</button>
+                <button class="redbutton-ghost">Medium</button>
+                <button class="redbutton-ghost redbutton-large">Large</button>
+                <button class="redbutton-ghost" disabled>Disabled</button>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>JSON Structure</h2>
+            <p>The Redbutton component data is available in <code>design-system.json</code> for Figma integration.</p>
+            <div class="code-block">
+{
+  "name": "Redbutton",
+  "type": "button",
+  "variants": {
+    "primary": {
+      "backgroundColor": "#DC2626",
+      "textColor": "#FFFFFF",
+      "borderRadius": "8px",
+      "fontFamily": "Inter",
+      "fontSize": "16px",
+      "fontWeight": "600"
+    }
+  }
+}
+            </div>
+        </div>
+    </div>
+</body>
+</html>

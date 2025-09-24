@@ -1,0 +1,240 @@
+{
+  "name": "Design System Components",
+  "version": "1.0.0",
+  "description": "JSON-based design system components for Figma integration",
+  "components": {
+    "Redbutton": {
+      "name": "Redbutton",
+      "type": "button",
+      "variants": {
+        "primary": {
+          "name": "Primary Redbutton",
+          "properties": {
+            "backgroundColor": "#DC2626",
+            "backgroundColorHover": "#B91C1C",
+            "backgroundColorActive": "#991B1B",
+            "backgroundColorDisabled": "#FCA5A5",
+            "textColor": "#FFFFFF",
+            "textColorDisabled": "#FEF2F2",
+            "borderRadius": "8px",
+            "borderWidth": "0px",
+            "borderColor": "transparent",
+            "padding": {
+              "top": "12px",
+              "right": "24px",
+              "bottom": "12px",
+              "left": "24px"
+            },
+            "fontFamily": "Inter",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "24px",
+            "letterSpacing": "0px",
+            "minWidth": "120px",
+            "height": "48px",
+            "boxShadow": "0 1px 2px 0 rgba(0, 0, 0, 0.05)",
+            "boxShadowHover": "0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)",
+            "transition": "all 0.2s ease-in-out",
+            "cursor": "pointer"
+          },
+          "states": {
+            "default": {
+              "backgroundColor": "#DC2626",
+              "textColor": "#FFFFFF"
+            },
+            "hover": {
+              "backgroundColor": "#B91C1C",
+              "boxShadow": "0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)"
+            },
+            "active": {
+              "backgroundColor": "#991B1B",
+              "transform": "translateY(1px)"
+            },
+            "disabled": {
+              "backgroundColor": "#FCA5A5",
+              "textColor": "#FEF2F2",
+              "cursor": "not-allowed"
+            }
+          }
+        },
+        "secondary": {
+          "name": "Secondary Redbutton",
+          "properties": {
+            "backgroundColor": "transparent",
+            "backgroundColorHover": "#FEF2F2",
+            "backgroundColorActive": "#FEE2E2",
+            "backgroundColorDisabled": "transparent",
+            "textColor": "#DC2626",
+            "textColorDisabled": "#FCA5A5",
+            "borderRadius": "8px",
+            "borderWidth": "1px",
+            "borderColor": "#DC2626",
+            "borderColorHover": "#B91C1C",
+            "borderColorDisabled": "#FCA5A5",
+            "padding": {
+              "top": "12px",
+              "right": "24px",
+              "bottom": "12px",
+              "left": "24px"
+            },
+            "fontFamily": "Inter",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "24px",
+            "letterSpacing": "0px",
+            "minWidth": "120px",
+            "height": "48px",
+            "boxShadow": "none",
+            "boxShadowHover": "0 1px 2px 0 rgba(0, 0, 0, 0.05)",
+            "transition": "all 0.2s ease-in-out",
+            "cursor": "pointer"
+          }
+        },
+        "ghost": {
+          "name": "Ghost Redbutton",
+          "properties": {
+            "backgroundColor": "transparent",
+            "backgroundColorHover": "#FEF2F2",
+            "backgroundColorActive": "#FEE2E2",
+            "backgroundColorDisabled": "transparent",
+            "textColor": "#DC2626",
+            "textColorDisabled": "#FCA5A5",
+            "borderRadius": "8px",
+            "borderWidth": "0px",
+            "borderColor": "transparent",
+            "padding": {
+              "top": "12px",
+              "right": "24px",
+              "bottom": "12px",
+              "left": "24px"
+            },
+            "fontFamily": "Inter",
+            "fontSize": "16px",
+            "fontWeight": "600",
+            "lineHeight": "24px",
+            "letterSpacing": "0px",
+            "minWidth": "120px",
+            "height": "48px",
+            "boxShadow": "none",
+            "boxShadowHover": "none",
+            "transition": "all 0.2s ease-in-out",
+            "cursor": "pointer"
+          }
+        }
+      },
+      "sizes": {
+        "small": {
+          "padding": {
+            "top": "8px",
+            "right": "16px",
+            "bottom": "8px",
+            "left": "16px"
+          },
+          "fontSize": "14px",
+          "lineHeight": "20px",
+          "height": "36px",
+          "minWidth": "100px"
+        },
+        "medium": {
+          "padding": {
+            "top": "12px",
+            "right": "24px",
+            "bottom": "12px",
+            "left": "24px"
+          },
+          "fontSize": "16px",
+          "lineHeight": "24px",
+          "height": "48px",
+          "minWidth": "120px"
+        },
+        "large": {
+          "padding": {
+            "top": "16px",
+            "right": "32px",
+            "bottom": "16px",
+            "left": "32px"
+          },
+          "fontSize": "18px",
+          "lineHeight": "28px",
+          "height": "56px",
+          "minWidth": "140px"
+        }
+      }
+    }
+  },
+  "tokens": {
+    "colors": {
+      "red": {
+        "50": "#FEF2F2",
+        "100": "#FEE2E2",
+        "200": "#FECACA",
+        "300": "#FCA5A5",
+        "400": "#F87171",
+        "500": "#EF4444",
+        "600": "#DC2626",
+        "700": "#B91C1C",
+        "800": "#991B1B",
+        "900": "#7F1D1D"
+      }
+    },
+    "typography": {
+      "fontFamily": "Inter",
+      "fontSizes": {
+        "sm": "14px",
+        "base": "16px",
+        "lg": "18px"
+      },
+      "fontWeights": {
+        "medium": "500",
+        "semibold": "600",
+        "bold": "700"
+      },
+      "lineHeights": {
+        "tight": "20px",
+        "normal": "24px",
+        "relaxed": "28px"
+      }
+    },
+    "spacing": {
+      "xs": "4px",
+      "sm": "8px",
+      "md": "12px",
+      "lg": "16px",
+      "xl": "24px",
+      "2xl": "32px"
+    },
+    "borderRadius": {
+      "sm": "4px",
+      "md": "8px",
+      "lg": "12px"
+    },
+    "shadows": {
+      "sm": "0 1px 2px 0 rgba(0, 0, 0, 0.05)",
+      "md": "0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)",
+      "lg": "0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05)"
+    }
+  },
+  "usage": {
+    "description": "Redbutton component with three variants (primary, secondary, ghost) and three sizes (small, medium, large)",
+    "examples": [
+      {
+        "variant": "primary",
+        "size": "medium",
+        "text": "Click me",
+        "description": "Primary call-to-action Redbutton"
+      },
+      {
+        "variant": "secondary",
+        "size": "medium",
+        "text": "Cancel",
+        "description": "Secondary action Redbutton"
+      },
+      {
+        "variant": "ghost",
+        "size": "small",
+        "text": "Learn more",
+        "description": "Subtle action Redbutton"
+      }
+    ]
+  }
+}
