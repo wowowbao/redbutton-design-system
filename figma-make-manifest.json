@@ -1,0 +1,74 @@
+{
+  "name": "Redbutton Design System",
+  "version": "1.0.0",
+  "description": "Red button component design system for Figma Make",
+  "author": "wowowbao",
+  "css": "https://wowowbao.github.io/redbutton-design-system/figma-make.css",
+  "components": [
+    {
+      "name": "Redbutton",
+      "id": "redbutton",
+      "class": "redbutton",
+      "description": "Red button component with multiple variants and sizes",
+      "variants": {
+        "primary": {
+          "class": "redbutton--primary",
+          "description": "Primary red button with solid background"
+        },
+        "secondary": {
+          "class": "redbutton--secondary", 
+          "description": "Secondary red button with outline"
+        },
+        "ghost": {
+          "class": "redbutton--ghost",
+          "description": "Ghost red button with transparent background"
+        }
+      },
+      "sizes": {
+        "small": {
+          "class": "redbutton--small",
+          "description": "Small button size"
+        },
+        "medium": {
+          "class": "redbutton--medium",
+          "description": "Medium button size"
+        },
+        "large": {
+          "class": "redbutton--large",
+          "description": "Large button size"
+        }
+      },
+      "properties": {
+        "text": {
+          "type": "string",
+          "default": "Button",
+          "description": "Button text content"
+        },
+        "disabled": {
+          "type": "boolean",
+          "default": false,
+          "description": "Whether button is disabled"
+        }
+      }
+    }
+  ],
+  "tokens": {
+    "colors": {
+      "red-600": "#DC2626",
+      "red-700": "#B91C1C", 
+      "red-800": "#991B1B",
+      "red-300": "#FCA5A5",
+      "white": "#FFFFFF"
+    },
+    "typography": {
+      "font-family": "Inter",
+      "font-weight": "600"
+    },
+    "spacing": {
+      "padding-sm": "8px 16px",
+      "padding-md": "12px 24px", 
+      "padding-lg": "16px 32px"
+    },
+    "border-radius": "8px"
+  }
+}

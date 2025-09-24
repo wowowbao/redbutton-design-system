@@ -1,0 +1,131 @@
+/* Redbutton Design System for Figma Make */
+/* Hosted at: https://wowowbao.github.io/redbutton-design-system/figma-make.css */
+
+:root {
+  /* Redbutton Colors */
+  --redbutton-red-600: #DC2626;
+  --redbutton-red-700: #B91C1C;
+  --redbutton-red-800: #991B1B;
+  --redbutton-red-300: #FCA5A5;
+  --redbutton-white: #FFFFFF;
+  --redbutton-text-disabled: #FEF2F2;
+  
+  /* Redbutton Spacing */
+  --redbutton-padding-sm: 8px 16px;
+  --redbutton-padding-md: 12px 24px;
+  --redbutton-padding-lg: 16px 32px;
+  
+  /* Redbutton Typography */
+  --redbutton-font-family: 'Inter', sans-serif;
+  --redbutton-font-size-sm: 14px;
+  --redbutton-font-size-md: 16px;
+  --redbutton-font-size-lg: 18px;
+  --redbutton-font-weight: 600;
+  
+  /* Redbutton Border Radius */
+  --redbutton-border-radius: 8px;
+}
+
+/* Redbutton Component Styles */
+.redbutton {
+  font-family: var(--redbutton-font-family);
+  font-weight: var(--redbutton-font-weight);
+  border-radius: var(--redbutton-border-radius);
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+/* Primary Variant */
+.redbutton--primary {
+  background-color: var(--redbutton-red-600);
+  color: var(--redbutton-white);
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.redbutton--primary:hover {
+  background-color: var(--redbutton-red-700);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.redbutton--primary:active {
+  background-color: var(--redbutton-red-800);
+  transform: translateY(1px);
+}
+
+.redbutton--primary:disabled {
+  background-color: var(--redbutton-red-300);
+  color: var(--redbutton-text-disabled);
+  cursor: not-allowed;
+}
+
+/* Secondary Variant */
+.redbutton--secondary {
+  background-color: transparent;
+  color: var(--redbutton-red-600);
+  border: 1px solid var(--redbutton-red-600);
+}
+
+.redbutton--secondary:hover {
+  background-color: #FEF2F2;
+  border-color: var(--redbutton-red-700);
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.redbutton--secondary:active {
+  background-color: #FEE2E2;
+}
+
+.redbutton--secondary:disabled {
+  background-color: transparent;
+  color: var(--redbutton-red-300);
+  border-color: var(--redbutton-red-300);
+  cursor: not-allowed;
+}
+
+/* Ghost Variant */
+.redbutton--ghost {
+  background-color: transparent;
+  color: var(--redbutton-red-600);
+  border: none;
+}
+
+.redbutton--ghost:hover {
+  background-color: #FEF2F2;
+}
+
+.redbutton--ghost:active {
+  background-color: #FEE2E2;
+}
+
+.redbutton--ghost:disabled {
+  background-color: transparent;
+  color: var(--redbutton-red-300);
+  cursor: not-allowed;
+}
+
+/* Size Variants */
+.redbutton--small {
+  padding: var(--redbutton-padding-sm);
+  font-size: var(--redbutton-font-size-sm);
+  min-width: 100px;
+  height: 36px;
+}
+
+.redbutton--medium {
+  padding: var(--redbutton-padding-md);
+  font-size: var(--redbutton-font-size-md);
+  min-width: 120px;
+  height: 48px;
+}
+
+.redbutton--large {
+  padding: var(--redbutton-padding-lg);
+  font-size: var(--redbutton-font-size-lg);
+  min-width: 140px;
+  height: 56px;
+}
