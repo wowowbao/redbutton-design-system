@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Figma Make Redbutton Demo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="figma-make.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f8fafc;
+            padding: 40px;
+            margin: 0;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            color: #1f2937;
+            margin-bottom: 8px;
+        }
+        
+        .subtitle {
+            color: #6b7280;
+            margin-bottom: 40px;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+        }
+        
+        .section h2 {
+            color: #374151;
+            margin-bottom: 16px;
+            font-size: 18px;
+        }
+        
+        .button-group {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        
+        .code-block {
+            background: #f3f4f6;
+            border-radius: 8px;
+            padding: 16px;
+            font-family: 'Monaco', 'Menlo', monospace;
+            font-size: 14px;
+            color: #374151;
+            overflow-x: auto;
+            margin-top: 16px;
+        }
+        
+        .url-box {
+            background: #fef3c7;
+            border: 1px solid #f59e0b;
+            border-radius: 8px;
+            padding: 16px;
+            margin: 20px 0;
+        }
+        
+        .url-box code {
+            background: #ffffff;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-family: 'Monaco', 'Menlo', monospace;
+            color: #92400e;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Figma Make Redbutton Demo</h1>
+        <p class="subtitle">CSS-based design system ready for Figma Make integration</p>
+        
+        <div class="url-box">
+            <strong>Figma Make Integration URL:</strong><br>
+            <code>https://wowowbao.github.io/redbutton-design-system/figma-make-manifest.json</code>
+        </div>
+        
+        <div class="section">
+            <h2>Primary Redbuttons</h2>
+            <div class="button-group">
+                <button class="redbutton redbutton--primary redbutton--small">Small</button>
+                <button class="redbutton redbutton--primary redbutton--medium">Medium</button>
+                <button class="redbutton redbutton--primary redbutton--large">Large</button>
+                <button class="redbutton redbutton--primary redbutton--medium" disabled>Disabled</button>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>Secondary Redbuttons</h2>
+            <div class="button-group">
+                <button class="redbutton redbutton--secondary redbutton--small">Small</button>
+                <button class="redbutton redbutton--secondary redbutton--medium">Medium</button>
+                <button class="redbutton redbutton--secondary redbutton--large">Large</button>
+                <button class="redbutton redbutton--secondary redbutton--medium" disabled>Disabled</button>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>Ghost Redbuttons</h2>
+            <div class="button-group">
+                <button class="redbutton redbutton--ghost redbutton--small">Small</button>
+                <button class="redbutton redbutton--ghost redbutton--medium">Medium</button>
+                <button class="redbutton redbutton--ghost redbutton--large">Large</button>
+                <button class="redbutton redbutton--ghost redbutton--medium" disabled>Disabled</button>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>How to Use in Figma Make</h2>
+            <p>1. Open Figma Make</p>
+            <p>2. Go to Design Systems</p>
+            <p>3. Add External Design System</p>
+            <p>4. Enter this URL:</p>
+            <div class="code-block">
+https://wowowbao.github.io/redbutton-design-system/figma-make-manifest.json
+            </div>
+            <p>5. Your Redbutton component will be available with all variants and sizes!</p>
+        </div>
+        
+        <div class="section">
+            <h2>CSS Classes Available</h2>
+            <div class="code-block">
+/* Base class */
+.redbutton
+
+/* Variants */
+.redbutton--primary
+.redbutton--secondary  
+.redbutton--ghost
+
+/* Sizes */
+.redbutton--small
+.redbutton--medium
+.redbutton--large
+
+/* Example usage */
+&lt;button class="redbutton redbutton--primary redbutton--medium"&gt;
+  Click me
+&lt;/button&gt;
+            </div>
+        </div>
+    </div>
+</body>
+</html>
