@@ -9,7 +9,7 @@
       "name": "Redbutton",
       "id": "redbutton",
       "description": "Red button component with multiple variants and sizes",
-      "renderer": "https://yourusername.github.io/redbutton-design-system/redbutton-renderer.js",
+      "renderer": "https://wowowbao.github.io/redbutton-design-system/redbutton-renderer.js",
       "schema": {
         "type": "object",
         "properties": {

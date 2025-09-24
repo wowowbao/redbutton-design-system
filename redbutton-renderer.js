@@ -8,7 +8,7 @@ class RedbuttonRenderer {
 
   async loadDesignSystem() {
     if (!this.designSystem) {
-      const response = await fetch('https://yourusername.github.io/redbutton-design-system/design-system.json');
+      const response = await fetch('https://wowowbao.github.io/redbutton-design-system/design-system.json');
       this.designSystem = await response.json();
     }
     return this.designSystem;
